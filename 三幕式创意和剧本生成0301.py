@@ -416,7 +416,10 @@ with st.sidebar:
                  "google/gemini-3-pro-preview",
                  "google/gemini-3.1-pro-preview",
                  "gpt-4o",
-                 "gpt-4o-mini"]  # 严格按照需求增加该模型
+                 "gpt-4o-mini",
+                 "stepfun/step-3.5-flash",
+                 "qwen/qwen3.5-397b-a17b",
+                 "deepseek/deepseek-v3.2"]  # 严格按照需求增加该模型
             )
 
     # 更新 Service 配置
